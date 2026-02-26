@@ -14,10 +14,8 @@ env/
 *.pt
 *.ckpt
 
-# Dataset files (too large for GitHub)
-logmel_256_colormap/
+# Audio files (too large for GitHub)
 50-words TORGO-1/
-masks/
 
 # Training outputs
 checkpoints/results/
