@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+hint_venv/
+venv/
+ENV/
+env/
+
+# Model checkpoints (large files)
+*.pth
+*.pt
+*.ckpt
+
+# Dataset files (too large for GitHub)
+logmel_256_colormap/
+50-words TORGO-1/
+masks/
+
+# Training outputs
+checkpoints/results/
+results/
+wandb/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
